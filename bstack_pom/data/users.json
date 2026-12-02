@@ -1,0 +1,8 @@
+{
+  "valid": [
+    {"username": "demouser", "password": "testingisfun99"},
+    {"username": "fav_user", "password": "testingisfun99"},
+    {"username": "existing_orders_user", "password": "testingisfun99"}
+  ],
+  "locked": {"username": "locked_user", "password": "testingisfun99"}
+}
